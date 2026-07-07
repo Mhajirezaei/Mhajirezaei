@@ -39,6 +39,10 @@ We are Sanay and Sonay Hajirezaei, 15-year-old twin sisters from Iran, actively 
   <img src="https://img.shields.io/badge/Deep%20Learning-90%25-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Regression%20Models-100%25-brightgreen?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Classification-100%25-brightgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LSTM%20Models-100%25-brightgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Transformer%20Models-100%25-brightgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CNN%20Models-100%25-brightgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG%20-brightgreen?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Artificial%20Intelligence-80%25-purple?style=for-the-badge" />
   <img src="https://img.shields.io/badge/AI%20Tools-80%25-yellow?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Blockchain-20%25-lightgrey?style=for-the-badge" />
