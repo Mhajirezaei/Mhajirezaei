@@ -28,6 +28,7 @@ We are Sanay and Sonay Hajirezaei, 15-year-old twin sisters from Iran, actively 
 - 🏅 **4th National Rank** — Khwarizmi Youth Festival
 - 🏅 Multiple top national rankings in **Sandbox** and **AIOCUP**
 - 🏆 1st provincial rank in the **Farda Culture and Art Festival**
+- 🥈 **Silver Medal** — Achieved 2nd Place Certificate at the National **AiroCup** Competition
 
 ---
 
@@ -115,7 +116,7 @@ We are Sanay and Sonay Hajirezaei, 15-year-old twin sisters from Iran, actively 
 
 - Email: **info@sanay-sonay.ir**
 - LinkedIn: **[sanay-sonay-hajirezaei](https://www.linkedin.com/in/sanay-sonay-hajirezaei-3346a3385/)**
-
+- Telegram: **@SanayHajirezaei** - **@SonayHajirezaei**
 ---
 
 <p align="center">
