@@ -25,7 +25,7 @@ We are Sanay and Sonay Hajirezaei, 15-year-old twin sisters from Iran, actively 
 - 🥈 **Silver Medal** — 1i1w International Competition, Istanbul (2026)
 - 🌍 **Top 44 teams worldwide** — NASA Space Apps Challenge (2025)
 - 🇳🇱 **Top 30 teams** — AICUP Netherlands (2026)
-- 🏅 **4th National Rank** — Khwarizmi Youth Festival
+- 🏅 **1th National Rank** — Khwarizmi Youth Festival
 - 🏅 Multiple top national rankings in **Sandbox** and **AIOCUP**
 - 🏆 1st provincial rank in the **Farda Culture and Art Festival**
 - 🥈 **Silver Medal** — Achieved 2nd Place Certificate at the National **AiroCup** Competition
